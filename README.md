@@ -1,5 +1,7 @@
 Nombre del alumno: Isaac Gonzalez Cazares
+
 Número de control: 26491025
+
 Fecha: 2/10/26
 
 Este proyecto trata sobre el promedio de 3 calificaciones, donde puedes escribir el nombre de la asignatura, su calificación y al final te da el promedio junto con la calificación de las asignaturas.
